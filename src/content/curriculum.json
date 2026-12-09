@@ -1,0 +1,3011 @@
+{
+  "periods": [
+    {
+      "id": "p1",
+      "name": {
+        "pt": "1º período",
+        "en": "Term 1"
+      },
+      "title": {
+        "pt": "Fundamentos",
+        "en": "Foundations"
+      },
+      "desc": {
+        "pt": "Python, terminal, SQL e algoritmos. Quem já programa pode ir direto aos problem sets; quem está começando deve fazer os cursos inteiros, começando pelo CC50.",
+        "en": "Python, the terminal, SQL and algorithms. If you already code, go straight to the problem sets; if you are starting out, take the courses in full, beginning with CS50."
+      },
+      "courses": [
+        {
+          "code": "FDE-101",
+          "hours": 40,
+          "kind": "required",
+          "title": {
+            "pt": "Python para engenharia",
+            "en": "Python for engineering"
+          },
+          "why": {
+            "pt": "Python é a língua franca de IA e de quase todo SDK que você vai integrar no cliente. Quem já programa em outra linguagem faz a transição rápido.",
+            "en": "Python is the lingua franca of AI and of nearly every SDK you will integrate at a customer. If you already code in another language, the switch is quick."
+          },
+          "deliverable": {
+            "pt": "Um utilitário de linha de comando em Python que resolve um problema seu, publicado no GitHub com testes.",
+            "en": "A Python command-line utility that solves a problem of your own, published on GitHub with tests."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Introduction to Programming with Python (CS50P)",
+                "en": "CS50's Introduction to Programming with Python (CS50P)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/python/",
+              "note": {
+                "pt": "Problem sets com correção automática.",
+                "en": "Problem sets with automatic grading."
+              }
+            },
+            {
+              "inst": "UC Berkeley",
+              "title": {
+                "pt": "CS 61A: Structure and Interpretation of Computer Programs",
+                "en": "CS 61A: Structure and Interpretation of Computer Programs"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs61a.org/",
+              "note": {
+                "pt": "O curso de entrada da computação em Berkeley, em Python. Mais fundo que o CS50P.",
+                "en": "Berkeley's entry CS course, in Python. Deeper than CS50P."
+              }
+            },
+            {
+              "inst": "USP",
+              "title": {
+                "pt": "Introdução à Ciência da Computação com Python, Parte 1",
+                "en": "Introdução à Ciência da Computação com Python, Parte 1"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/ciencia-computacao-python-conceitos",
+              "note": {
+                "pt": "Prof. Fabio Kon, IME-USP. Há uma Parte 2 na sequência.",
+                "en": "Prof. Fabio Kon, IME-USP. In Portuguese; Part 2 follows."
+              }
+            },
+            {
+              "inst": "Harvard · Fundação Estudar",
+              "title": {
+                "pt": "CC50, a versão em português do CS50",
+                "en": "CC50, a versão em português do CS50"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://napratica.org.br/curso-de-harvard-traduzido-cc50",
+              "note": {
+                "pt": "Comece por aqui se nunca programou.",
+                "en": "Portuguese version of CS50. Start here if you have never coded."
+              }
+            },
+            {
+              "inst": "USP",
+              "title": {
+                "pt": "Portal e-Aulas USP",
+                "en": "USP e-Aulas portal"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Videoaulas",
+                "en": "Video lectures"
+              },
+              "url": "https://eaulas.usp.br/",
+              "note": {
+                "pt": "Videoaulas abertas de graduação; procure Engenharia de Computação e Estatística.",
+                "en": "In Portuguese. Open undergraduate video lectures; look for Computer Engineering and Statistics."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-102",
+          "hours": 15,
+          "kind": "required",
+          "title": {
+            "pt": "Terminal, Git e ferramentas",
+            "en": "Terminal, Git and tooling"
+          },
+          "why": {
+            "pt": "No cliente você trabalha em ambientes que não escolheu. Shell, SSH, depuração e automação precisam ser reflexo.",
+            "en": "At the customer you work in environments you did not choose. Shell, SSH, debugging and automation must be reflexes."
+          },
+          "deliverable": {
+            "pt": "Seus dotfiles versionados e um script que sobe seu ambiente de trabalho do zero.",
+            "en": "Your dotfiles under version control and a script that brings up your work environment from scratch."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "The Missing Semester of Your CS Education (edição 2026)",
+                "en": "The Missing Semester of Your CS Education (edição 2026)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://missing.csail.mit.edu/",
+              "note": {
+                "pt": "Nove aulas de uma hora, com exercícios.",
+                "en": "Nine one-hour lectures, with exercises."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-103",
+          "hours": 35,
+          "kind": "required",
+          "title": {
+            "pt": "SQL e modelagem de dados",
+            "en": "SQL and data modeling"
+          },
+          "why": {
+            "pt": "Quase todo projeto de FDE começa nos dados do cliente: bagunçados, sem documentação e em bancos diferentes.",
+            "en": "Almost every FDE project starts with the customer's data: messy, undocumented and spread across databases."
+          },
+          "deliverable": {
+            "pt": "Pegue uma base de dados pública (por exemplo, de dados.gov.br), modele, carregue e responda cinco perguntas de negócio em SQL.",
+            "en": "Take a public dataset, model it, load it and answer five business questions in SQL."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Introduction to Databases with SQL",
+                "en": "CS50's Introduction to Databases with SQL"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/sql/",
+              "note": {
+                "pt": "Modelagem, consultas, índices e escala.",
+                "en": "Modeling, queries, indexes and scale."
+              }
+            },
+            {
+              "inst": "UC Berkeley",
+              "title": {
+                "pt": "Data 100: Principles and Techniques of Data Science",
+                "en": "Data 100: Principles and Techniques of Data Science"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://ds100.org/",
+              "note": {
+                "pt": "Limpeza e exploração de dados reais com pandas e SQL.",
+                "en": "Cleaning and exploring real data with pandas and SQL."
+              }
+            },
+            {
+              "inst": "Univesp",
+              "title": {
+                "pt": "Aulas de Banco de Dados no canal da Univesp",
+                "en": "Aulas de Banco de Dados no canal da Univesp"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Videoaulas",
+                "en": "Video lectures"
+              },
+              "url": "https://www.youtube.com/@univesp",
+              "note": {
+                "pt": "Procure a playlist de Banco de Dados da graduação em computação.",
+                "en": "In Portuguese. Look for the Databases playlist."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-104",
+          "hours": 50,
+          "kind": "required",
+          "title": {
+            "pt": "Algoritmos e estruturas de dados",
+            "en": "Algorithms and data structures"
+          },
+          "why": {
+            "pt": "Os processos seletivos de FDE mantêm a entrevista de código. Aqui é preparo de entrevista, com base sólida.",
+            "en": "FDE hiring loops keep the coding interview. This is interview prep on a solid base."
+          },
+          "deliverable": {
+            "pt": "Quarenta problemas resolvidos em Python, explicando a solução em voz alta, em inglês.",
+            "en": "Forty problems solved in Python, explaining each solution out loud in English."
+          },
+          "resources": [
+            {
+              "inst": "Princeton",
+              "title": {
+                "pt": "Algorithms, Part I (Coursera)",
+                "en": "Algorithms, Part I (Coursera)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/algorithms-part1",
+              "note": {
+                "pt": "Sedgewick e Wayne. Gratuito, com exercícios em Java. Faça antes do 6.006.",
+                "en": "Sedgewick and Wayne. Free, with Java assignments. Take it before 6.006."
+              }
+            },
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.006 Introduction to Algorithms (OpenCourseWare)",
+                "en": "6.006 Introduction to Algorithms (OpenCourseWare)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+              "note": {
+                "pt": "Aulas em vídeo, listas e provas com gabarito.",
+                "en": "Video lectures, problem sets and exams with solutions."
+              }
+            },
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50x, semanas 3 a 5 (algoritmos, memória, estruturas de dados)",
+                "en": "CS50x, semanas 3 a 5 (algoritmos, memória, estruturas de dados)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/x/",
+              "note": {
+                "pt": "Revisão mais leve, antes do 6.006.",
+                "en": "A lighter review before 6.006."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-105",
+          "hours": 15,
+          "kind": "required",
+          "title": {
+            "pt": "Git e GitHub na prática",
+            "en": "Git and GitHub in practice"
+          },
+          "why": {
+            "pt": "Todo o seu trabalho no cliente passa por branches, pull requests, revisão de código e automação. E o GitHub é onde seu portfólio mora.",
+            "en": "All your work at a customer goes through branches, pull requests, code review and automation. And GitHub is where your portfolio lives."
+          },
+          "deliverable": {
+            "pt": "Um repositório seu com README em inglês, histórico de commits limpo, um pull request revisado e um workflow do GitHub Actions rodando os testes.",
+            "en": "A repository of your own with an English README, a clean commit history, a reviewed pull request and a GitHub Actions workflow running the tests."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "Missing Semester: aula de controle de versão",
+                "en": "Missing Semester: version control lecture"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://missing.csail.mit.edu/",
+              "note": {
+                "pt": "Explica o modelo de dados do Git, que é o que destrava o resto.",
+                "en": "Explains Git's data model, which unlocks everything else."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-106",
+          "hours": 25,
+          "kind": "required",
+          "title": {
+            "pt": "Web, HTTP e redes",
+            "en": "Web, HTTP and networking"
+          },
+          "why": {
+            "pt": "Integração é a rotina do FDE. Sem entender HTTP, DNS, TLS e proxies você não consegue depurar a rede do cliente.",
+            "en": "Integration is the FDE's routine. Without HTTP, DNS, TLS and proxies you cannot debug a customer's network."
+          },
+          "deliverable": {
+            "pt": "Um texto curto explicando, passo a passo, o que acontece entre digitar uma URL e a página aparecer, com capturas das suas próprias requisições.",
+            "en": "A short write-up explaining, step by step, what happens between typing a URL and the page appearing, with captures of your own requests."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS144 Introduction to Computer Networking",
+                "en": "CS144 Introduction to Computer Networking"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs144.github.io/",
+              "note": {
+                "pt": "Para ir fundo: TCP/IP implementado do zero.",
+                "en": "To go deep: TCP/IP implemented from scratch."
+              }
+            },
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Web Programming with Python and JavaScript",
+                "en": "CS50's Web Programming with Python and JavaScript"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/web/",
+              "note": {
+                "pt": "A web de ponta a ponta, com projetos.",
+                "en": "The web end to end, with projects."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-107",
+          "hours": 40,
+          "kind": "elective",
+          "title": {
+            "pt": "Sistemas operacionais e arquitetura",
+            "en": "Operating systems and architecture"
+          },
+          "why": {
+            "pt": "Processos, memória, arquivos e concorrência explicam a maioria dos problemas estranhos de produção.",
+            "en": "Processes, memory, files and concurrency explain most strange production problems."
+          },
+          "deliverable": {
+            "pt": "Os dois primeiros labs de um dos cursos.",
+            "en": "The first two labs of one of the courses."
+          },
+          "resources": [
+            {
+              "inst": "Carnegie Mellon",
+              "title": {
+                "pt": "15-213 Introduction to Computer Systems",
+                "en": "15-213 Introduction to Computer Systems"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.cs.cmu.edu/~213/",
+              "note": {
+                "pt": "O curso do livro CS:APP, com os labs clássicos.",
+                "en": "The CS:APP course, with the classic labs."
+              }
+            },
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.1810 Operating System Engineering",
+                "en": "6.1810 Operating System Engineering"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://pdos.csail.mit.edu/6.1810/",
+              "note": {
+                "pt": "Um sistema operacional pequeno, lido e modificado por você.",
+                "en": "A small operating system that you read and modify."
+              }
+            },
+            {
+              "inst": "Univesp",
+              "title": {
+                "pt": "Aulas de Sistemas Operacionais no canal da Univesp",
+                "en": "Univesp Operating Systems lectures"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.youtube.com/@univesp",
+              "note": {
+                "pt": "Procure a playlist de Sistemas Operacionais.",
+                "en": "In Portuguese. Look for the Operating Systems playlist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": {
+        "pt": "2º período",
+        "en": "Term 2"
+      },
+      "title": {
+        "pt": "Sistemas em produção",
+        "en": "Systems in production"
+      },
+      "desc": {
+        "pt": "Como sistemas grandes funcionam e falham. O FDE é quem depura a integração às três da tarde, com o cliente olhando.",
+        "en": "How large systems work and fail. The FDE is the one debugging the integration at 3 pm with the customer watching."
+      },
+      "courses": [
+        {
+          "code": "FDE-201",
+          "hours": 70,
+          "kind": "required",
+          "title": {
+            "pt": "Sistemas distribuídos",
+            "en": "Distributed systems"
+          },
+          "why": {
+            "pt": "Filas, replicação, consistência e falhas parciais aparecem em toda integração corporativa.",
+            "en": "Queues, replication, consistency and partial failure show up in every enterprise integration."
+          },
+          "deliverable": {
+            "pt": "Labs 1 e 2 concluídos. Os demais são crédito extra.",
+            "en": "Labs 1 and 2 done. The rest is extra credit."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.5840 Distributed Systems",
+                "en": "6.5840 Distributed Systems"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://pdos.csail.mit.edu/6.824/",
+              "note": {
+                "pt": "Aulas, artigos e os famosos labs em Go (MapReduce, Raft).",
+                "en": "Lectures, papers and the famous Go labs (MapReduce, Raft)."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-202",
+          "hours": 60,
+          "kind": "elective",
+          "title": {
+            "pt": "Bancos de dados por dentro",
+            "en": "Database internals"
+          },
+          "why": {
+            "pt": "Para quando o gargalo do cliente for o banco e você precisar explicar o porquê.",
+            "en": "For when the customer's bottleneck is the database and you need to explain why."
+          },
+          "deliverable": {
+            "pt": "Um relatório de otimização: uma consulta lenta, o plano de execução e a correção medida.",
+            "en": "An optimization report: one slow query, its execution plan and the measured fix."
+          },
+          "resources": [
+            {
+              "inst": "Carnegie Mellon",
+              "title": {
+                "pt": "15-445/645 Intro to Database Systems (Fall 2025)",
+                "en": "15-445/645 Intro to Database Systems (Fall 2025)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://15445.courses.cs.cmu.edu/fall2025/",
+              "note": {
+                "pt": "Aulas do Andy Pavlo no YouTube, com projetos.",
+                "en": "Andy Pavlo's lectures on YouTube, with projects."
+              }
+            },
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.5830 Database Systems",
+                "en": "6.5830 Database Systems"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://dsg.csail.mit.edu/6.5830/",
+              "note": {
+                "pt": "Leituras e labs, sem vídeo.",
+                "en": "Readings and labs, no video."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-203",
+          "hours": 30,
+          "kind": "elective",
+          "title": {
+            "pt": "Projeto de sistemas",
+            "en": "System design"
+          },
+          "why": {
+            "pt": "Dá vocabulário para discutir arquitetura com o time do cliente.",
+            "en": "Gives you the vocabulary to discuss architecture with the customer's team."
+          },
+          "deliverable": {
+            "pt": "Um design doc de duas páginas para um sistema que você já operou.",
+            "en": "A two-page design doc for a system you have operated."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.033 Computer System Engineering (OpenCourseWare)",
+                "en": "6.033 Computer System Engineering (OpenCourseWare)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+              "note": {
+                "pt": "Leitura crítica de artigos clássicos de sistemas.",
+                "en": "Critical reading of classic systems papers."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-204",
+          "hours": 15,
+          "kind": "required",
+          "title": {
+            "pt": "Segurança",
+            "en": "Security"
+          },
+          "why": {
+            "pt": "Você vai manipular dados sensíveis dentro da rede de outra empresa. Erro aqui encerra contrato.",
+            "en": "You will handle sensitive data inside another company's network. A mistake here ends the contract."
+          },
+          "deliverable": {
+            "pt": "Um checklist de segurança para implantar software no ambiente de um cliente.",
+            "en": "A security checklist for deploying software into a customer environment."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Introduction to Cybersecurity",
+                "en": "CS50's Introduction to Cybersecurity"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/cybersecurity/",
+              "note": {
+                "pt": "Contas, dados, sistemas, software e privacidade.",
+                "en": "Accounts, data, systems, software and privacy."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2i",
+      "name": {
+        "pt": "3º período",
+        "en": "Term 3"
+      },
+      "title": {
+        "pt": "Infraestrutura e integração",
+        "en": "Infrastructure and integration"
+      },
+      "desc": {
+        "pt": "Onde o software roda e como ele conversa com o resto. O FDE costuma ser quem sobe o ambiente, automatiza o deploy e liga o produto aos sistemas do cliente.",
+        "en": "Where software runs and how it talks to everything else. The FDE is often the one who stands up the environment, automates the deploy and wires the product into the customer's systems."
+      },
+      "courses": [
+        {
+          "code": "FDE-211",
+          "hours": 45,
+          "kind": "required",
+          "title": {
+            "pt": "Containers, Kubernetes e operação",
+            "en": "Containers, Kubernetes and operations"
+          },
+          "why": {
+            "pt": "A maior parte dos ambientes de cliente roda em containers. Você precisa empacotar, implantar, monitorar e depurar sem ajuda.",
+            "en": "Most customer environments run on containers. You need to package, deploy, monitor and debug on your own."
+          },
+          "deliverable": {
+            "pt": "Uma aplicação sua em container, implantada na nuvem com entrega contínua, com um alerta configurado e um teste de carga.",
+            "en": "An app of yours in a container, deployed to the cloud with continuous delivery, with one alert configured and a load test."
+          },
+          "resources": [
+            {
+              "inst": "Duke University",
+              "title": {
+                "pt": "Cloud Virtualization, Containers and APIs (Coursera)",
+                "en": "Cloud Virtualization, Containers and APIs (Coursera)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/cloud-virtualization-containers-api-duke",
+              "note": {
+                "pt": "Máquinas virtuais, containers, Kubernetes, microsserviços, alertas e testes de carga.",
+                "en": "Virtual machines, containers, Kubernetes, microservices, alerts and load testing."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-212",
+          "hours": 30,
+          "kind": "required",
+          "title": {
+            "pt": "Nuvem e infraestrutura",
+            "en": "Cloud and infrastructure"
+          },
+          "why": {
+            "pt": "Ambiente criado à mão não se repete. No cliente, tudo precisa ser recriável e auditável.",
+            "en": "A hand-built environment cannot be reproduced. At a customer, everything must be re-creatable and auditable."
+          },
+          "deliverable": {
+            "pt": "A infraestrutura de um projeto seu descrita como código e um pipeline que testa e implanta a cada merge.",
+            "en": "The infrastructure of one of your projects described as code, and a pipeline that tests and deploys on every merge."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS349D Cloud Computing Technology",
+                "en": "CS349D Cloud Computing Technology"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Leituras",
+                "en": "Readings"
+              },
+              "url": "https://web.stanford.edu/class/cs349d/",
+              "note": {
+                "pt": "Seminário com os artigos que formaram a nuvem.",
+                "en": "A seminar on the papers that shaped the cloud."
+              }
+            },
+            {
+              "inst": "University of Illinois Urbana-Champaign",
+              "title": {
+                "pt": "Cloud Computing Concepts, Part 1 (Coursera)",
+                "en": "Cloud Computing Concepts, Part 1 (Coursera)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/cloud-computing",
+              "note": {
+                "pt": "Os conceitos de sistemas distribuídos por trás da nuvem.",
+                "en": "The distributed-systems concepts behind the cloud."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-214",
+          "hours": 20,
+          "kind": "required",
+          "title": {
+            "pt": "APIs e integrações",
+            "en": "APIs and integrations"
+          },
+          "why": {
+            "pt": "REST, autenticação, webhooks e limites de taxa: é assim que o produto se liga aos sistemas do cliente.",
+            "en": "REST, authentication, webhooks and rate limits: this is how the product connects to the customer's systems."
+          },
+          "deliverable": {
+            "pt": "Uma integração entre dois serviços reais com OAuth, webhook, retentativa idempotente e tratamento de limite de taxa.",
+            "en": "An integration between two real services with OAuth, a webhook, idempotent retries and rate-limit handling."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS142 Web Applications",
+                "en": "CS142 Web Applications"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://web.stanford.edu/class/cs142/",
+              "note": {
+                "pt": "Sessões, autenticação e APIs de aplicações web.",
+                "en": "Sessions, authentication and web application APIs."
+              }
+            },
+            {
+              "inst": "Duke University",
+              "title": {
+                "pt": "Cloud Virtualization, Containers and APIs (Coursera)",
+                "en": "Cloud Virtualization, Containers and APIs (Coursera)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/cloud-virtualization-containers-api-duke",
+              "note": {
+                "pt": "Máquinas virtuais, containers, Kubernetes, microsserviços, alertas e testes de carga.",
+                "en": "Virtual machines, containers, Kubernetes, microservices, alerts and load testing."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2d",
+      "name": {
+        "pt": "4º período",
+        "en": "Term 4"
+      },
+      "title": {
+        "pt": "Interface e Design System",
+        "en": "Interface and design systems"
+      },
+      "desc": {
+        "pt": "FDEs constroem telas o tempo todo: painéis, ferramentas internas, demos. Um design system é o que permite entregar interface boa em dias.",
+        "en": "FDEs build screens all the time: dashboards, internal tools, demos. A design system is what lets you ship good interface in days."
+      },
+      "courses": [
+        {
+          "code": "FDE-221",
+          "hours": 40,
+          "kind": "required",
+          "title": {
+            "pt": "Front-end moderno",
+            "en": "Modern front end"
+          },
+          "why": {
+            "pt": "React, TypeScript e Next.js são o caminho mais curto entre uma ideia e algo que o cliente consegue usar.",
+            "en": "React, TypeScript and Next.js are the shortest path from an idea to something the customer can use."
+          },
+          "deliverable": {
+            "pt": "Uma ferramenta interna pequena, com login e uma tela de dados, publicada na web.",
+            "en": "A small internal tool, with login and one data screen, published on the web."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS142 Web Applications",
+                "en": "CS142 Web Applications"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://web.stanford.edu/class/cs142/",
+              "note": {
+                "pt": "Fundamentos de aplicações web, com projetos.",
+                "en": "Web application fundamentals, with projects."
+              }
+            },
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Web Programming with Python and JavaScript",
+                "en": "CS50's Web Programming with Python and JavaScript"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/web/",
+              "note": {
+                "pt": "React, APIs e aplicações completas, com projetos.",
+                "en": "React, APIs and full applications, with projects."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-222",
+          "hours": 25,
+          "kind": "required",
+          "title": {
+            "pt": "Design de interface e Design Systems",
+            "en": "Interface design and design systems"
+          },
+          "why": {
+            "pt": "Tokens, componentes e padrões reutilizáveis: você para de decidir cor e espaçamento a cada tela e entrega com consistência.",
+            "en": "Tokens, components and reusable patterns: you stop deciding color and spacing on every screen and ship consistently."
+          },
+          "deliverable": {
+            "pt": "Um mini design system seu: tokens de cor, tipografia e espaçamento, seis componentes documentados no Storybook e uma tela montada só com eles.",
+            "en": "A mini design system of your own: color, type and spacing tokens, six components documented in Storybook, and one screen built only from them."
+          },
+          "resources": [
+            {
+              "inst": "CalArts",
+              "title": {
+                "pt": "UI / UX Design Specialization (Coursera)",
+                "en": "UI / UX Design Specialization (Coursera)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Especialização",
+                "en": "Specialization"
+              },
+              "url": "https://www.coursera.org/specializations/ui-ux-design",
+              "note": {
+                "pt": "Elementos visuais, componentes consistentes e protótipos.",
+                "en": "Visual elements, consistent components and prototypes."
+              }
+            },
+            {
+              "inst": "Georgia Tech",
+              "title": {
+                "pt": "Introduction to User Experience Design (Coursera)",
+                "en": "Introduction to User Experience Design (Coursera)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/user-experience-design",
+              "note": {
+                "pt": "O ciclo de design: requisitos, protótipo e avaliação.",
+                "en": "The design cycle: requirements, prototype and evaluation."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-223",
+          "hours": 20,
+          "kind": "elective",
+          "title": {
+            "pt": "Usabilidade e acessibilidade",
+            "en": "Usability and accessibility"
+          },
+          "why": {
+            "pt": "A ferramenta só gera valor se as pessoas do cliente conseguirem usá-la, todas elas.",
+            "en": "The tool only creates value if the customer's people can use it, all of them."
+          },
+          "deliverable": {
+            "pt": "Uma avaliação de usabilidade e acessibilidade de uma tela sua, com cinco problemas encontrados e corrigidos.",
+            "en": "A usability and accessibility review of one of your screens, with five problems found and fixed."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.831 User Interface Design and Implementation (OpenCourseWare)",
+                "en": "6.831 User Interface Design and Implementation (OpenCourseWare)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/",
+              "note": {
+                "pt": "Princípios de projeto de interface e avaliação com usuários.",
+                "en": "Interface design principles and user evaluation."
+              }
+            },
+            {
+              "inst": "University of Michigan",
+              "title": {
+                "pt": "UX Design: From Concept to Prototype",
+                "en": "UX Design: From Concept to Prototype"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://online.umich.edu/courses/ux-design-from-concept-to-prototype",
+              "note": {
+                "pt": "Pesquisa, personas, storyboards e protótipos.",
+                "en": "Research, personas, storyboards and prototypes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": {
+        "pt": "5º período",
+        "en": "Term 5"
+      },
+      "title": {
+        "pt": "IA e modelos de linguagem",
+        "en": "AI and language models"
+      },
+      "desc": {
+        "pt": "Quase toda vaga de FDE hoje é em empresa de IA. Você precisa entender o modelo o suficiente para saber o que ele faz bem, o que faz mal e como medir.",
+        "en": "Almost every FDE opening today is at an AI company. You need to understand the model well enough to know what it does well, what it does badly, and how to measure it."
+      },
+      "courses": [
+        {
+          "code": "FDE-301",
+          "hours": 25,
+          "kind": "required",
+          "title": {
+            "pt": "Deep learning essencial",
+            "en": "Deep learning essentials"
+          },
+          "why": {
+            "pt": "A base mínima para acompanhar o restante do período.",
+            "en": "The minimum base to follow the rest of the term."
+          },
+          "deliverable": {
+            "pt": "Os três labs do 6.S191.",
+            "en": "The three 6.S191 labs."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "6.S191 Introduction to Deep Learning",
+                "en": "6.S191 Introduction to Deep Learning"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://introtodeeplearning.com/",
+              "note": {
+                "pt": "Nove aulas e três labs no Colab, refeito todo ano.",
+                "en": "Nine lectures and three Colab labs, rebuilt every year."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS229 Machine Learning",
+                "en": "CS229 Machine Learning"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs229.stanford.edu/",
+              "note": {
+                "pt": "Para aprofundar a matemática. Opcional.",
+                "en": "To go deeper on the math. Optional."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-302",
+          "hours": 45,
+          "kind": "required",
+          "title": {
+            "pt": "Transformers e LLMs",
+            "en": "Transformers and LLMs"
+          },
+          "why": {
+            "pt": "Tokenização, atenção, treino, ajuste fino, RAG e avaliação: o vocabulário diário da função.",
+            "en": "Tokenization, attention, training, fine-tuning, RAG and evaluation: the daily vocabulary of the role."
+          },
+          "deliverable": {
+            "pt": "Um RAG sobre documentos públicos em português, com um conjunto de avaliação de 50 perguntas.",
+            "en": "A RAG system over public documents, with a 50-question evaluation set."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CME 295 Transformers & Large Language Models",
+                "en": "CME 295 Transformers & Large Language Models"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cme295.stanford.edu/",
+              "note": {
+                "pt": "Nove aulas no YouTube. Comece por aqui.",
+                "en": "Nine lectures on YouTube. Start here."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS224N Natural Language Processing with Deep Learning",
+                "en": "CS224N Natural Language Processing with Deep Learning"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://web.stanford.edu/class/cs224n/",
+              "note": {
+                "pt": "O curso clássico, mais longo e mais fundo.",
+                "en": "The classic course, longer and deeper."
+              }
+            },
+            {
+              "inst": "USP",
+              "title": {
+                "pt": "Processamento Neural de Linguagem Natural em Português I",
+                "en": "Processamento Neural de Linguagem Natural em Português I"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/learn/processamento-neural-linguagem-natural-em-portugues-i",
+              "note": {
+                "pt": "IME-USP e C4AI, com exemplos em português brasileiro.",
+                "en": "IME-USP and C4AI, in Portuguese with Brazilian Portuguese examples."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS336 Language Modeling from Scratch",
+                "en": "CS336 Language Modeling from Scratch"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs336.stanford.edu/",
+              "note": {
+                "pt": "Avançado: construir um LLM inteiro. Crédito extra.",
+                "en": "Advanced: build a whole LLM. Extra credit."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-303",
+          "hours": 40,
+          "kind": "required",
+          "title": {
+            "pt": "IA aplicada com Python",
+            "en": "Applied AI with Python"
+          },
+          "why": {
+            "pt": "Busca, otimização e aprendizado, implementados na mão.",
+            "en": "Search, optimization and learning, implemented by hand."
+          },
+          "deliverable": {
+            "pt": "Os projetos do curso no seu GitHub.",
+            "en": "The course projects on your GitHub."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "CS50's Introduction to Artificial Intelligence with Python",
+                "en": "CS50's Introduction to Artificial Intelligence with Python"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://cs50.harvard.edu/ai/",
+              "note": {
+                "pt": "Projetos práticos a cada semana.",
+                "en": "Hands-on projects every week."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-304",
+          "hours": 10,
+          "kind": "elective",
+          "title": {
+            "pt": "Seminário: fronteira da área",
+            "en": "Seminar: the frontier"
+          },
+          "why": {
+            "pt": "Para conversar de igual para igual com clientes que acompanham as novidades.",
+            "en": "So you can talk as a peer with customers who follow the news."
+          },
+          "deliverable": {
+            "pt": "Resumo de uma página de três palestras, em inglês.",
+            "en": "A one-page summary of three talks, in English."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS25 Transformers United",
+                "en": "CS25 Transformers United"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Seminário",
+                "en": "Seminar"
+              },
+              "url": "https://web.stanford.edu/class/cs25/",
+              "note": {
+                "pt": "Palestras de pesquisadores, gravadas e abertas.",
+                "en": "Researcher talks, recorded and open."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": {
+        "pt": "6º período",
+        "en": "Term 6"
+      },
+      "title": {
+        "pt": "Agentes e engenharia de IA",
+        "en": "Agents and AI engineering"
+      },
+      "desc": {
+        "pt": "O núcleo técnico da função em 2026: construir, avaliar e colocar agentes em produção dentro do ambiente de um cliente.",
+        "en": "The technical core of the role in 2026: building, evaluating and shipping agents inside a customer's environment."
+      },
+      "courses": [
+        {
+          "code": "FDE-401",
+          "hours": 35,
+          "kind": "required",
+          "title": {
+            "pt": "Agentes de IA",
+            "en": "AI agents"
+          },
+          "why": {
+            "pt": "Raciocínio, planejamento, ferramentas, memória e segurança de agentes.",
+            "en": "Reasoning, planning, tools, memory and agent safety."
+          },
+          "deliverable": {
+            "pt": "Um agente que resolve uma tarefa real de ponta a ponta, com log de cada decisão.",
+            "en": "An agent that solves a real task end to end, logging every decision."
+          },
+          "resources": [
+            {
+              "inst": "UC Berkeley",
+              "title": {
+                "pt": "LLM Agents MOOC (Fall 2024)",
+                "en": "LLM Agents MOOC (Fall 2024)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://llmagents-learning.org/f24",
+              "note": {
+                "pt": "Comece por este.",
+                "en": "Start with this one."
+              }
+            },
+            {
+              "inst": "UC Berkeley",
+              "title": {
+                "pt": "Agentic AI MOOC (Fall 2025)",
+                "en": "Agentic AI MOOC (Fall 2025)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://agenticai-learning.org/f25",
+              "note": {
+                "pt": "A continuação: projeto, avaliação e implantação.",
+                "en": "The follow-up: design, evaluation and deployment."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS329A Self-Improving AI Agents",
+                "en": "CS329A Self-Improving AI Agents"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Leituras",
+                "en": "Readings"
+              },
+              "url": "https://cs329a.stanford.edu/",
+              "note": {
+                "pt": "Lista de artigos por tema.",
+                "en": "Paper list by topic."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-402",
+          "hours": 30,
+          "kind": "required",
+          "title": {
+            "pt": "Desenvolvimento de software com agentes",
+            "en": "Software development with agents"
+          },
+          "why": {
+            "pt": "FDEs entregam rápido porque programam com agentes de código. É habilidade cobrada em entrevista.",
+            "en": "FDEs ship fast because they code with coding agents. It is tested in interviews."
+          },
+          "deliverable": {
+            "pt": "As tarefas do CS146S.",
+            "en": "The CS146S assignments."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS146S The Modern Software Developer",
+                "en": "CS146S The Modern Software Developer"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://themodernsoftware.dev/",
+              "note": {
+                "pt": "Aulas, slides e tarefas públicas.",
+                "en": "Public lectures, slides and assignments."
+              }
+            },
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS224G Programming AI Apps in the LLM Age",
+                "en": "CS224G Programming AI Apps in the LLM Age"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Slides",
+                "en": "Slides"
+              },
+              "url": "https://web.stanford.edu/class/cs224g/",
+              "note": {
+                "pt": "Padrões de aplicações com LLM.",
+                "en": "LLM application patterns."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-403",
+          "hours": 20,
+          "kind": "required",
+          "title": {
+            "pt": "APIs de modelos, tool use e MCP",
+            "en": "Model APIs, tool use and MCP"
+          },
+          "why": {
+            "pt": "A parte de mão na massa: conectar um modelo aos sistemas do cliente.",
+            "en": "The hands-on part: connecting a model to the customer's systems."
+          },
+          "deliverable": {
+            "pt": "Um servidor MCP que expõe um sistema que você conhece bem, como uma API interna ou uma base de dados.",
+            "en": "An MCP server exposing a system you know well, such as an internal API or a database."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS146S The Modern Software Developer (aulas de MCP e agentes)",
+                "en": "CS146S The Modern Software Developer (MCP and agent lectures)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://themodernsoftware.dev/",
+              "note": {
+                "pt": "Anatomia de agentes, MCP e engenharia de contexto.",
+                "en": "Agent anatomy, MCP and context engineering."
+              }
+            },
+            {
+              "inst": "UC Berkeley",
+              "title": {
+                "pt": "LLM Agents MOOC: ferramentas e frameworks",
+                "en": "LLM Agents MOOC: tools and frameworks"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://llmagents-learning.org/f24",
+              "note": {
+                "pt": "Aulas sobre uso de ferramentas e infraestrutura de agentes.",
+                "en": "Lectures on tool use and agent infrastructure."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-404",
+          "hours": 35,
+          "kind": "required",
+          "title": {
+            "pt": "IA em produção e avaliação",
+            "en": "AI in production and evaluation"
+          },
+          "why": {
+            "pt": "Demo é fácil. O trabalho do FDE é fazer funcionar todos os dias, e provar com números.",
+            "en": "Demos are easy. The FDE's job is to make it work every day, and prove it with numbers."
+          },
+          "deliverable": {
+            "pt": "Seu agente da FDE-401 implantado, com avaliação automatizada e painel de custo e latência.",
+            "en": "Your FDE-401 agent deployed, with automated evals and a cost and latency dashboard."
+          },
+          "resources": [
+            {
+              "inst": "Stanford",
+              "title": {
+                "pt": "CS329S Machine Learning Systems Design",
+                "en": "CS329S Machine Learning Systems Design"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Notas de aula",
+                "en": "Lecture notes"
+              },
+              "url": "https://stanford-cs329s.github.io/",
+              "note": {
+                "pt": "Dados, implantação e monitoramento.",
+                "en": "Data, deployment and monitoring."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "name": {
+        "pt": "7º período",
+        "en": "Term 7"
+      },
+      "title": {
+        "pt": "Cliente, comunicação e negócio",
+        "en": "Customer, communication and business"
+      },
+      "desc": {
+        "pt": "O que separa um FDE de um bom engenheiro de backend. Metade da função é entender o problema de alguém que não fala a sua língua técnica.",
+        "en": "What separates an FDE from a good backend engineer. Half the job is understanding the problem of someone who doesn't speak your technical language."
+      },
+      "courses": [
+        {
+          "code": "FDE-501",
+          "hours": 20,
+          "kind": "required",
+          "title": {
+            "pt": "Falar e apresentar",
+            "en": "Speaking and presenting"
+          },
+          "why": {
+            "pt": "Você vai apresentar para diretoria, defender escopo e explicar falhas.",
+            "en": "You will present to executives, defend scope and explain failures."
+          },
+          "deliverable": {
+            "pt": "Uma demo técnica de cinco minutos, gravada em inglês, para um público não técnico.",
+            "en": "A five-minute technical demo, recorded in English, for a non-technical audience."
+          },
+          "resources": [
+            {
+              "inst": "MIT",
+              "title": {
+                "pt": "How to Speak, Patrick Winston",
+                "en": "How to Speak, Patrick Winston"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Aula",
+                "en": "Lecture"
+              },
+              "url": "https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/",
+              "note": {
+                "pt": "Uma hora. Assista duas vezes.",
+                "en": "One hour. Watch it twice."
+              }
+            },
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "Rhetoric: The Art of Persuasive Writing and Public Speaking",
+                "en": "Rhetoric: The Art of Persuasive Writing and Public Speaking"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://pll.harvard.edu/course/rhetoric-art-persuasive-writing-and-public-speaking",
+              "note": {
+                "pt": "Gratuito como ouvinte no edX.",
+                "en": "Free to audit on edX."
+              }
+            },
+            {
+              "inst": "Stanford GSB",
+              "title": {
+                "pt": "Think Fast, Talk Smart",
+                "en": "Think Fast, Talk Smart"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Podcast",
+                "en": "Podcast"
+              },
+              "url": "https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast",
+              "note": {
+                "pt": "Comunicação espontânea, em episódios curtos.",
+                "en": "Spontaneous communication, in short episodes."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-502",
+          "hours": 20,
+          "kind": "required",
+          "title": {
+            "pt": "Negociação e gestão de projeto",
+            "en": "Negotiation and project management"
+          },
+          "why": {
+            "pt": "Escopo, prazo e expectativa são negociados toda semana.",
+            "en": "Scope, deadline and expectations are negotiated every week."
+          },
+          "deliverable": {
+            "pt": "Um documento de escopo de uma página para um projeto fictício: o que entra, o que não entra, como medir sucesso.",
+            "en": "A one-page scope document for a fictional project: what is in, what is out, how success is measured."
+          },
+          "resources": [
+            {
+              "inst": "Harvard",
+              "title": {
+                "pt": "Program on Negotiation: relatórios gratuitos",
+                "en": "Program on Negotiation: relatórios gratuitos"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Leituras",
+                "en": "Readings"
+              },
+              "url": "https://www.pon.harvard.edu/",
+              "note": {
+                "pt": "Material do Harvard Law School.",
+                "en": "Material from Harvard Law School."
+              }
+            },
+            {
+              "inst": "USP",
+              "title": {
+                "pt": "Cursos da USP no Coursera, incluindo Gestão de Projetos",
+                "en": "Cursos da USP no Coursera, incluindo Gestão de Projetos"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/usp",
+              "note": {
+                "pt": "Procure Introdução aos Princípios e Práticas da Gestão de Projetos.",
+                "en": "In Portuguese. Look for the project management course."
+              }
+            },
+            {
+              "inst": "FGV",
+              "title": {
+                "pt": "Cursos gratuitos da FGV",
+                "en": "Cursos gratuitos da FGV"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://educacao-executiva.fgv.br/cursos/gratuitos",
+              "note": {
+                "pt": "Há opções curtas de negociação e gestão.",
+                "en": "In Portuguese. Short negotiation and management options."
+              }
+            }
+          ]
+        },
+        {
+          "code": "FDE-503",
+          "hours": 25,
+          "kind": "required",
+          "title": {
+            "pt": "Produto e startups",
+            "en": "Product and startups"
+          },
+          "why": {
+            "pt": "O FDE leva o que aprende no cliente de volta para o produto. Precisa pensar como fundador.",
+            "en": "The FDE brings what they learn at the customer back to the product. You need to think like a founder."
+          },
+          "deliverable": {
+            "pt": "Entreviste três pessoas sobre um problema do trabalho delas e escreva o que descobriu.",
+            "en": "Interview three people about a problem in their work and write up what you found."
+          },
+          "resources": [
+            {
+              "inst": "Stanford · Y Combinator",
+              "title": {
+                "pt": "How to Start a Startup (CS183B)",
+                "en": "How to Start a Startup (CS183B)"
+              },
+              "lang": "EN",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://startupclass.samaltman.com/",
+              "note": {
+                "pt": "Vinte aulas dadas em Stanford.",
+                "en": "Twenty lectures given at Stanford."
+              }
+            },
+            {
+              "inst": "Unicamp",
+              "title": {
+                "pt": "Cursos da Unicamp no Coursera",
+                "en": "Cursos da Unicamp no Coursera"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Curso",
+                "en": "Course"
+              },
+              "url": "https://www.coursera.org/unicamp",
+              "note": {
+                "pt": "Opções em português de empreendedorismo e inovação.",
+                "en": "Portuguese options on entrepreneurship and innovation."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "name": {
+        "pt": "8º período",
+        "en": "Term 8"
+      },
+      "title": {
+        "pt": "Conclusão e mercado",
+        "en": "Capstone and job market"
+      },
+      "desc": {
+        "pt": "O trabalho de conclusão é uma implantação de verdade. É ele que você mostra na entrevista.",
+        "en": "The capstone is a real deployment. It is what you show in the interview."
+      },
+      "courses": [
+        {
+          "code": "FDE-601",
+          "hours": 80,
+          "kind": "required",
+          "title": {
+            "pt": "Trabalho de conclusão: uma implantação real",
+            "en": "Capstone: a real deployment"
+          },
+          "why": {
+            "pt": "Encontre um cliente de verdade (uma ONG, um pequeno negócio, uma área da sua empresa) e resolva um problema dele com IA, do diagnóstico à entrega.",
+            "en": "Find a real customer (a nonprofit, a small business, a team at your company) and solve one of their problems with AI, from discovery to handoff."
+          },
+          "deliverable": {
+            "pt": "Repositório, documento de escopo, relatório de avaliação e um vídeo de demonstração em inglês. Use o projeto como peça central do currículo e ensaie três simulações de entrevista contando essa história.",
+            "en": "Repository, scope document, evaluation report and a demo video in English. Make the project the centerpiece of your resume and rehearse three mock interviews telling its story."
+          },
+          "resources": [
+            {
+              "inst": "Roteiro",
+              "title": {
+                "pt": "Diagnóstico → escopo → protótipo em uma semana → implantação → avaliação → documento de passagem",
+                "en": "Discovery → scope → one-week prototype → deployment → evaluation → handoff document"
+              },
+              "lang": "PT",
+              "format": {
+                "pt": "Projeto",
+                "en": "Project"
+              },
+              "url": null,
+              "note": {
+                "pt": "Os critérios estão no fim desta página.",
+                "en": "See the graduation criteria on the home page."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "id": "fundamentos",
+      "featured": false,
+      "title": {
+        "pt": "Fundamentos de computação",
+        "en": "Computing fundamentals"
+      },
+      "desc": {
+        "pt": "Python, terminal, SQL, algoritmos, redes e sistemas operacionais. A base para qualquer carreira em software.",
+        "en": "Python, the terminal, SQL, algorithms, networking and operating systems. The base for any software career."
+      },
+      "courses": [
+        "FDE-101",
+        "FDE-102",
+        "FDE-103",
+        "FDE-104",
+        "FDE-106",
+        "FDE-107"
+      ]
+    },
+    {
+      "id": "github",
+      "featured": false,
+      "title": {
+        "pt": "Git e GitHub",
+        "en": "Git and GitHub"
+      },
+      "desc": {
+        "pt": "Controle de versão, colaboração por pull request e automação com GitHub Actions.",
+        "en": "Version control, pull-request collaboration and automation with GitHub Actions."
+      },
+      "courses": [
+        "FDE-102",
+        "FDE-105",
+        "FDE-212"
+      ]
+    },
+    {
+      "id": "infraestrutura",
+      "featured": false,
+      "title": {
+        "pt": "Infraestrutura e nuvem",
+        "en": "Infrastructure and cloud"
+      },
+      "desc": {
+        "pt": "Linux, containers, Kubernetes, infraestrutura como código, observabilidade, integrações e segurança.",
+        "en": "Linux, containers, Kubernetes, infrastructure as code, observability, integrations and security."
+      },
+      "courses": [
+        "FDE-211",
+        "FDE-212",
+        "FDE-214",
+        "FDE-201",
+        "FDE-204"
+      ]
+    },
+    {
+      "id": "design-system",
+      "featured": false,
+      "title": {
+        "pt": "Front-end e Design System",
+        "en": "Front end and design systems"
+      },
+      "desc": {
+        "pt": "React e Next.js, tokens e componentes reutilizáveis, usabilidade e acessibilidade.",
+        "en": "React and Next.js, tokens and reusable components, usability and accessibility."
+      },
+      "courses": [
+        "FDE-221",
+        "FDE-222",
+        "FDE-223"
+      ]
+    },
+    {
+      "id": "ia",
+      "featured": false,
+      "title": {
+        "pt": "IA aplicada e agentes",
+        "en": "Applied AI and agents"
+      },
+      "desc": {
+        "pt": "Do deep learning essencial a agentes em produção, com avaliação.",
+        "en": "From deep learning essentials to agents in production, with evaluation."
+      },
+      "courses": [
+        "FDE-301",
+        "FDE-302",
+        "FDE-303",
+        "FDE-401",
+        "FDE-403",
+        "FDE-404"
+      ]
+    },
+    {
+      "id": "pre-venda",
+      "featured": false,
+      "title": {
+        "pt": "Pré-venda e demos",
+        "en": "Pre-sales and demos"
+      },
+      "desc": {
+        "pt": "Discovery, demonstrações, provas de conceito e propostas técnicas.",
+        "en": "Discovery, demos, proofs of concept and technical proposals."
+      },
+      "courses": [
+        "SE-401",
+        "SE-403",
+        "SE-404"
+      ]
+    },
+    {
+      "id": "fundador",
+      "featured": false,
+      "title": {
+        "pt": "Primeiros passos de fundador",
+        "en": "First steps as a founder"
+      },
+      "desc": {
+        "pt": "Ideia, cliente, MVP e captação, para quem quer testar uma startup antes de mergulhar na graduação.",
+        "en": "Idea, customer, MVP and fundraising, for anyone who wants to test a startup before diving into the full program."
+      },
+      "courses": [
+        "ST-101",
+        "ST-102",
+        "ST-201",
+        "ST-501"
+      ]
+    }
+  ],
+  "extraCourses": [
+    {
+      "code": "SE-201",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Nuvem e arquitetura de soluções",
+        "en": "Cloud and solution architecture"
+      },
+      "why": {
+        "pt": "O cliente vai perguntar onde o produto roda, quanto custa e como se liga ao que ele já tem. Você precisa desenhar a arquitetura na hora, no quadro.",
+        "en": "The customer will ask where the product runs, what it costs and how it connects to what they have. You need to draw the architecture on the spot, on the whiteboard."
+      },
+      "deliverable": {
+        "pt": "O diagrama de arquitetura de uma solução para um cliente fictício, com estimativa de custo mensal na nuvem.",
+        "en": "An architecture diagram for a fictional customer's solution, with a monthly cloud cost estimate."
+      },
+      "resources": [
+        {
+          "inst": "Stanford",
+          "title": {
+            "pt": "CS349D Cloud Computing Technology",
+            "en": "CS349D Cloud Computing Technology"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Leituras",
+            "en": "Readings"
+          },
+          "url": "https://web.stanford.edu/class/cs349d/",
+          "note": {
+            "pt": "Para aprofundar: os artigos que formaram a nuvem.",
+            "en": "To go deeper: the papers that shaped the cloud."
+          }
+        },
+        {
+          "inst": "University of Illinois Urbana-Champaign",
+          "title": {
+            "pt": "Cloud Computing Concepts, Part 1 (Coursera)",
+            "en": "Cloud Computing Concepts, Part 1 (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/cloud-computing",
+          "note": {
+            "pt": "Os conceitos de sistemas distribuídos por trás da nuvem.",
+            "en": "The distributed-systems concepts behind the cloud."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-202",
+      "hours": 15,
+      "kind": "required",
+      "title": {
+        "pt": "Segurança, privacidade e conformidade na venda",
+        "en": "Security, privacy and compliance in the deal"
+      },
+      "why": {
+        "pt": "Em venda corporativa, o questionário de segurança e a revisão jurídica de dados podem travar o negócio por meses. Quem responde a parte técnica é o SE.",
+        "en": "In enterprise deals, the security questionnaire and the data-protection review can stall a deal for months. The SE answers the technical part."
+      },
+      "deliverable": {
+        "pt": "Um questionário de segurança respondido para um produto seu (ou fictício), com um parágrafo explicando o tratamento de dados pessoais segundo a LGPD.",
+        "en": "A security questionnaire answered for a product of yours (or a fictional one), with a paragraph explaining personal-data processing under Brazil's LGPD."
+      },
+      "resources": [
+        {
+          "inst": "Harvard",
+          "title": {
+            "pt": "CS50's Introduction to Cybersecurity",
+            "en": "CS50's Introduction to Cybersecurity"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://cs50.harvard.edu/cybersecurity/",
+          "note": {
+            "pt": "Se ainda não fez a FDE-204, este é o ponto de partida.",
+            "en": "If you have not taken FDE-204, start here."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-401",
+      "hours": 30,
+      "kind": "required",
+      "title": {
+        "pt": "Vendas B2B, prospecção e discovery",
+        "en": "B2B sales, prospecting and discovery"
+      },
+      "why": {
+        "pt": "SE não costuma ter quota, mas vive dentro do funil, e o discovery decide o que a demo precisa provar. Entender prospecção, qualificação e fechamento muda como você usa seu tempo.",
+        "en": "SEs rarely carry quota, but they live inside the funnel, and discovery decides what the demo has to prove. Understanding prospecting, qualification and close changes how you spend your time."
+      },
+      "deliverable": {
+        "pt": "O mapa do ciclo de vendas de um produto B2B que você conhece e um roteiro de discovery com perguntas de negócio e técnicas, testado numa chamada simulada.",
+        "en": "A map of the sales cycle for a B2B product you know and a discovery script with business and technical questions, tested in a mock call."
+      },
+      "resources": [
+        {
+          "inst": "Northwestern (Kellogg)",
+          "title": {
+            "pt": "The Art of Sales: Mastering the Selling Process (Coursera)",
+            "en": "The Art of Sales: Mastering the Selling Process (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Especialização",
+            "en": "Specialization"
+          },
+          "url": "https://www.coursera.org/search?query=Art%20of%20Sales%20Northwestern",
+          "note": {
+            "pt": "Craig Wortmann: segmentação, prospecção, qualificação, reunião, pitch e fechamento. O link abre a busca no Coursera.",
+            "en": "Craig Wortmann: segmentation, prospecting, qualification, meetings, pitch and close. The link opens a Coursera search."
+          }
+        },
+        {
+          "inst": "University of Michigan",
+          "title": {
+            "pt": "Successful Negotiation (módulo de preparação)",
+            "en": "Successful Negotiation (preparation module)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/negotiation-skills",
+          "note": {
+            "pt": "Como preparar a conversa antes da reunião.",
+            "en": "How to prepare before the meeting."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-403",
+      "hours": 25,
+      "kind": "required",
+      "title": {
+        "pt": "Demonstrações técnicas",
+        "en": "Technical demos"
+      },
+      "why": {
+        "pt": "A demo é a hora em que o cliente vê o problema dele resolvido. Não é um tour pelo produto: é uma história com começo, conflito e resultado.",
+        "en": "The demo is when the customer sees their problem solved. It is not a product tour: it is a story with a beginning, a conflict and an outcome."
+      },
+      "deliverable": {
+        "pt": "Uma demo de dez minutos de uma aplicação sua, gravada em inglês, começando pelo problema do cliente e não pela tela de login.",
+        "en": "A ten-minute demo of an app of yours, recorded in English, opening with the customer's problem rather than the login screen."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "How to Speak, Patrick Winston",
+            "en": "How to Speak, Patrick Winston"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Aula",
+            "en": "Lecture"
+          },
+          "url": "https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/",
+          "note": {
+            "pt": "Como abrir, estruturar e fechar uma apresentação.",
+            "en": "How to open, structure and close a talk."
+          }
+        },
+        {
+          "inst": "Stanford GSB",
+          "title": {
+            "pt": "Think Fast, Talk Smart",
+            "en": "Think Fast, Talk Smart"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast",
+          "note": {
+            "pt": "Responder perguntas difíceis no meio da demo.",
+            "en": "Handling hard questions mid-demo."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-404",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "POCs, RFPs e propostas técnicas",
+        "en": "POCs, RFPs and technical proposals"
+      },
+      "why": {
+        "pt": "Uma prova de conceito sem critério de sucesso escrito termina com todos dizendo que foi bom e ninguém decidindo. E RFP e proposta são escrita técnica sob prazo.",
+        "en": "A proof of concept without written success criteria ends with everyone saying it went well and nobody deciding. RFPs and proposals are technical writing on a deadline."
+      },
+      "deliverable": {
+        "pt": "Um plano de POC de duas semanas com critérios de sucesso mensuráveis e uma proposta técnica de duas páginas.",
+        "en": "A two-week POC plan with measurable success criteria and a two-page technical proposal."
+      },
+      "resources": [
+        {
+          "inst": "Stanford",
+          "title": {
+            "pt": "Writing in the Sciences (Coursera)",
+            "en": "Writing in the Sciences (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/sciwrite",
+          "note": {
+            "pt": "Escrita clara e concisa; vale para propostas e respostas de RFP.",
+            "en": "Clear, concise writing; applies to proposals and RFP answers."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-501",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Valor de negócio: ROI, TCO e business case",
+        "en": "Business value: ROI, TCO and the business case"
+      },
+      "why": {
+        "pt": "Quem assina o contrato quer saber quanto custa, quanto economiza e em quanto tempo se paga. O SE traduz a solução técnica nesses números.",
+        "en": "Whoever signs wants to know what it costs, what it saves and how fast it pays back. The SE turns the technical solution into those numbers."
+      },
+      "deliverable": {
+        "pt": "Uma planilha de ROI e TCO para uma solução de software, com as premissas explícitas, e um resumo de uma página para o diretor financeiro.",
+        "en": "An ROI and TCO spreadsheet for a software solution, with explicit assumptions, and a one-page summary for the CFO."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "15.401 Finance Theory I (OpenCourseWare)",
+            "en": "15.401 Finance Theory I (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
+          "note": {
+            "pt": "Valor presente e orçamento de capital: as primeiras aulas bastam.",
+            "en": "Present value and capital budgeting: the first lectures are enough."
+          }
+        },
+        {
+          "inst": "Yale",
+          "title": {
+            "pt": "Financial Markets, Robert Shiller (Coursera)",
+            "en": "Financial Markets, Robert Shiller (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/financial-markets-global",
+          "note": {
+            "pt": "Prêmio Nobel de Economia; tem legendas em português do Brasil.",
+            "en": "Nobel laureate in economics; Brazilian Portuguese subtitles available."
+          }
+        },
+        {
+          "inst": "University of Michigan",
+          "title": {
+            "pt": "Successful Negotiation: Essential Strategies and Skills",
+            "en": "Successful Negotiation: Essential Strategies and Skills"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/negotiation-skills",
+          "note": {
+            "pt": "Gratuito como ouvinte: preparar, negociar, fechar e avaliar.",
+            "en": "Free to audit: prepare, negotiate, close and evaluate."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-601",
+      "hours": 60,
+      "kind": "required",
+      "title": {
+        "pt": "Projeto de conclusão: um ciclo de pré-venda completo",
+        "en": "Capstone: a full pre-sales cycle"
+      },
+      "why": {
+        "pt": "Simule um negócio inteiro, de ponta a ponta, com alguém fazendo o papel do cliente. É o material que você vai mostrar na entrevista.",
+        "en": "Run a whole deal end to end, with someone playing the customer. It is what you will show in the interview."
+      },
+      "deliverable": {
+        "pt": "Roteiro e gravação do discovery, demo gravada, plano de POC com critérios de sucesso, proposta técnica, business case e questionário de segurança respondido. Depois, reescreva o currículo para SE e ensaie uma demo de entrevista com esse material.",
+        "en": "Discovery script and recording, recorded demo, POC plan with success criteria, technical proposal, business case and an answered security questionnaire. Then rewrite your resume for SE and rehearse an interview demo with this material."
+      },
+      "resources": [
+        {
+          "inst": "Roteiro",
+          "title": {
+            "pt": "Discovery → demo → POC → proposta → business case → segurança",
+            "en": "Discovery → demo → POC → proposal → business case → security"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Projeto",
+            "en": "Project"
+          },
+          "url": null,
+          "note": {
+            "pt": "Os critérios estão no fim da página da graduação.",
+            "en": "See the criteria at the bottom of the program page."
+          }
+        }
+      ]
+    },
+    {
+      "code": "SE-503",
+      "hours": 20,
+      "kind": "elective",
+      "title": {
+        "pt": "Marketing e go-to-market",
+        "en": "Marketing and go-to-market"
+      },
+      "why": {
+        "pt": "Entender como a empresa escolhe o mercado, posiciona o produto e mede o cliente ajuda o SE a montar demos e propostas que falam a língua do comprador.",
+        "en": "Knowing how the company picks its market, positions the product and measures customers helps the SE build demos and proposals in the buyer's language."
+      },
+      "deliverable": {
+        "pt": "O posicionamento de um produto técnico para dois perfis de cliente diferentes, com o argumento principal de cada um.",
+        "en": "Positioning for a technical product aimed at two different customer profiles, with the main argument for each."
+      },
+      "resources": [
+        {
+          "inst": "Wharton (University of Pennsylvania)",
+          "title": {
+            "pt": "Introduction to Marketing (Coursera)",
+            "en": "Introduction to Marketing (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/wharton-marketing",
+          "note": {
+            "pt": "Marca, foco no cliente e go-to-market. Gratuito como ouvinte.",
+            "en": "Branding, customer centricity and go-to-market. Free to audit."
+          }
+        },
+        {
+          "inst": "Wharton (University of Pennsylvania)",
+          "title": {
+            "pt": "Customer Analytics (Coursera)",
+            "en": "Customer Analytics (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/customeranalytics",
+          "note": {
+            "pt": "Análise descritiva, preditiva e prescritiva aplicada a clientes.",
+            "en": "Descriptive, predictive and prescriptive analytics applied to customers."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-101",
+      "hours": 25,
+      "kind": "required",
+      "title": {
+        "pt": "Ideias e mentalidade de fundador",
+        "en": "Ideas and the founder mindset"
+      },
+      "why": {
+        "pt": "A maioria das startups morre por resolver um problema que ninguém tem. Aprenda a achar, avaliar e descartar ideias rápido.",
+        "en": "Most startups die solving a problem nobody has. Learn to find, judge and drop ideas fast."
+      },
+      "deliverable": {
+        "pt": "Uma lista de dez ideias, cada uma com o problema, quem sofre com ele e por que agora; escolha uma e justifique em uma página.",
+        "en": "A list of ten ideas, each with the problem, who has it and why now; pick one and justify it in one page."
+      },
+      "resources": [
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "Startup School",
+            "en": "Startup School"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.startupschool.org/",
+          "note": {
+            "pt": "Curso gratuito da YC sobre como começar uma startup, com aulas dos sócios.",
+            "en": "YC's free course on starting a startup, taught by YC partners."
+          }
+        },
+        {
+          "inst": "Stanford · Y Combinator",
+          "title": {
+            "pt": "How to Start a Startup (CS183B)",
+            "en": "How to Start a Startup (CS183B)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://startupclass.samaltman.com/",
+          "note": {
+            "pt": "Vinte aulas gravadas em Stanford com fundadores e sócios da YC.",
+            "en": "Twenty lectures recorded at Stanford with founders and YC partners."
+          }
+        },
+        {
+          "inst": "Stanford",
+          "title": {
+            "pt": "eCorner: Entrepreneurial Thought Leaders",
+            "en": "eCorner: Entrepreneurial Thought Leaders"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Palestras",
+            "en": "Talks"
+          },
+          "url": "https://ecorner.stanford.edu/",
+          "note": {
+            "pt": "Milhares de palestras gratuitas de fundadores e investidores, do Stanford Technology Ventures Program.",
+            "en": "Thousands of free talks by founders and investors, from the Stanford Technology Ventures Program."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-102",
+      "hours": 30,
+      "kind": "required",
+      "title": {
+        "pt": "Cliente, mercado e proposta de valor",
+        "en": "Customer, market and value proposition"
+      },
+      "why": {
+        "pt": "O que separa uma ideia de um negócio é um cliente que paga. Segmentar o mercado e escolher o primeiro nicho decide o resto.",
+        "en": "What separates an idea from a business is a paying customer. Segmenting the market and picking the first niche decides the rest."
+      },
+      "deliverable": {
+        "pt": "Vinte entrevistas com potenciais clientes, o mercado inicial escolhido, a persona e o tamanho de mercado calculado de baixo para cima.",
+        "en": "Twenty interviews with potential customers, the chosen beachhead market, the persona and a bottom-up market size."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "Entrepreneurship 101: Who is Your Customer? (MITx)",
+            "en": "Entrepreneurship 101: Who is Your Customer? (MITx)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://mitxonline.mit.edu/courses/course-v1:MITxT+Bootcamp1/",
+          "note": {
+            "pt": "Bill Aulet: segmentação, mercado inicial, persona e tamanho de mercado. Gratuito como ouvinte.",
+            "en": "Bill Aulet: segmentation, beachhead market, persona and market size. Free to audit."
+          }
+        },
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "Entrepreneurship 102: What Can You Do for Your Customer? (MITx)",
+            "en": "Entrepreneurship 102: What Can You Do for Your Customer? (MITx)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://mitxonline.mit.edu/courses/course-v1:MITxT+Bootcamp2/",
+          "note": {
+            "pt": "Do cliente ao produto: proposta de valor quantificada e posição competitiva.",
+            "en": "From customer to product: quantified value proposition and competitive position."
+          }
+        },
+        {
+          "inst": "USP",
+          "title": {
+            "pt": "Criação de Startups: Como desenvolver negócios inovadores (Coursera)",
+            "en": "Criação de Startups: Como desenvolver negócios inovadores (Coursera)"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/learn/criacao-startups",
+          "note": {
+            "pt": "Customer Development e Lean Startup, com fundadores de startups brasileiras.",
+            "en": "In Portuguese. Customer development and lean startup, with Brazilian founders."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-201",
+      "hours": 25,
+      "kind": "required",
+      "title": {
+        "pt": "MVP e product-market fit",
+        "en": "MVP and product-market fit"
+      },
+      "why": {
+        "pt": "Lançar cedo, medir e iterar é o que separa quem acha o encaixe com o mercado de quem passa anos construindo no escuro.",
+        "en": "Launching early, measuring and iterating is what separates those who find market fit from those who build in the dark for years."
+      },
+      "deliverable": {
+        "pt": "Um MVP no ar com usuários reais, a métrica principal definida e um relatório de duas semanas de uso.",
+        "en": "An MVP live with real users, the main metric defined, and a two-week usage report."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "15.390 New Enterprises (OpenCourseWare)",
+            "en": "15.390 New Enterprises (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/",
+          "note": {
+            "pt": "A disciplina de MIT que deu origem ao método Disciplined Entrepreneurship.",
+            "en": "The MIT course behind the Disciplined Entrepreneurship method."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "YC Startup Library",
+            "en": "YC Startup Library"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Biblioteca",
+            "en": "Library"
+          },
+          "url": "https://www.ycombinator.com/library",
+          "note": {
+            "pt": "Aulas, vídeos e textos de sócios e fundadores da YC, por tema.",
+            "en": "Lectures, videos and essays from YC partners and founders, by topic."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "Startup School",
+            "en": "Startup School"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.startupschool.org/",
+          "note": {
+            "pt": "Curso gratuito da YC sobre como começar uma startup, com aulas dos sócios.",
+            "en": "YC's free course on starting a startup, taught by YC partners."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-401",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Crescimento e métricas",
+        "en": "Growth and metrics"
+      },
+      "why": {
+        "pt": "Investidores e você mesmo vão julgar a startup pelos números: crescimento semanal, retenção, custo de aquisição e receita.",
+        "en": "Investors, and you, will judge the startup by its numbers: weekly growth, retention, acquisition cost and revenue."
+      },
+      "deliverable": {
+        "pt": "Um painel com as métricas do seu MVP e um plano de crescimento para as próximas oito semanas.",
+        "en": "A dashboard with your MVP's metrics and a growth plan for the next eight weeks."
+      },
+      "resources": [
+        {
+          "inst": "Wharton (University of Pennsylvania)",
+          "title": {
+            "pt": "Entrepreneurship Specialization (Coursera)",
+            "en": "Entrepreneurship Specialization (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Especialização",
+            "en": "Specialization"
+          },
+          "url": "https://www.coursera.org/search?query=Wharton%20Entrepreneurship%20Specialization",
+          "note": {
+            "pt": "Faça o curso 3, Growth Strategies. O link abre a busca no Coursera.",
+            "en": "Take course 3, Growth Strategies. The link opens a Coursera search."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "YC Startup Library",
+            "en": "YC Startup Library"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Biblioteca",
+            "en": "Library"
+          },
+          "url": "https://www.ycombinator.com/library",
+          "note": {
+            "pt": "Aulas, vídeos e textos de sócios e fundadores da YC, por tema.",
+            "en": "Lectures, videos and essays from YC partners and founders, by topic."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-501",
+      "hours": 30,
+      "kind": "required",
+      "title": {
+        "pt": "Finanças da startup e captação",
+        "en": "Startup finance and fundraising"
+      },
+      "why": {
+        "pt": "Saber quanto dinheiro você tem, quanto queima por mês e como funciona uma rodada evita as decisões mais caras do começo.",
+        "en": "Knowing how much cash you have, your monthly burn and how a round works avoids the costliest early mistakes."
+      },
+      "deliverable": {
+        "pt": "Um modelo financeiro de 18 meses, a tabela de participação (cap table) depois de uma rodada com SAFE e um pitch deck de dez slides.",
+        "en": "An 18-month financial model, the cap table after a SAFE round, and a ten-slide pitch deck."
+      },
+      "resources": [
+        {
+          "inst": "MIT",
+          "title": {
+            "pt": "15.431 Entrepreneurial Finance (OpenCourseWare)",
+            "en": "15.431 Entrepreneurial Finance (OpenCourseWare)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/",
+          "note": {
+            "pt": "Finanças de startups de tecnologia e dos primeiros estágios da empresa.",
+            "en": "Finance for technology startups and early-stage companies."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "The SAFE: documentos e guia",
+            "en": "The SAFE: documents and guide"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Documentos",
+            "en": "Documents"
+          },
+          "url": "https://www.ycombinator.com/safe/",
+          "note": {
+            "pt": "O contrato padrão de investimento inicial, criado na YC.",
+            "en": "The standard early investment agreement, created at YC."
+          }
+        },
+        {
+          "inst": "Wharton (University of Pennsylvania)",
+          "title": {
+            "pt": "Entrepreneurship 4: Financing and Profitability (Coursera)",
+            "en": "Entrepreneurship 4: Financing and Profitability (Coursera)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/search?query=Wharton%20Entrepreneurship%204%20Financing%20and%20Profitability",
+          "note": {
+            "pt": "O link abre a busca no Coursera.",
+            "en": "The link opens a Coursera search."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-502",
+      "hours": 12,
+      "kind": "required",
+      "title": {
+        "pt": "Estrutura jurídica e financeira no Brasil",
+        "en": "Legal and financial structure in Brazil"
+      },
+      "why": {
+        "pt": "CNPJ, tipo societário, acordo de sócios, propriedade intelectual e impostos: errar aqui custa caro na hora de receber investimento.",
+        "en": "Company registration, legal form, shareholder agreement, IP and taxes: getting these wrong is expensive when investment arrives."
+      },
+      "deliverable": {
+        "pt": "Uma página com a estrutura escolhida para a sua startup e os pontos do acordo de sócios.",
+        "en": "One page with the structure chosen for your startup and the key points of the shareholder agreement."
+      },
+      "resources": [
+        {
+          "inst": "USP",
+          "title": {
+            "pt": "Consolidando Empresas: Estrutura Jurídica e Financeira (Coursera)",
+            "en": "Consolidating Companies: Legal and Financial Structure"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.coursera.org/search?query=Consolidando%20Empresas%20Estrutura%20Jur%C3%ADdica%20e%20Financeira",
+          "note": {
+            "pt": "Núcleo de Empreendedorismo da USP. O link abre a busca no Coursera.",
+            "en": "In Portuguese, from USP's entrepreneurship center. The link opens a Coursera search."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-601",
+      "hours": 20,
+      "kind": "required",
+      "title": {
+        "pt": "Time, cultura e liderança",
+        "en": "Team, culture and leadership"
+      },
+      "why": {
+        "pt": "Escolher sócios, contratar os primeiros funcionários e liderar em meio a crises é metade do trabalho de um fundador.",
+        "en": "Choosing co-founders, hiring the first employees and leading through crises is half a founder's job."
+      },
+      "deliverable": {
+        "pt": "Um documento com os valores da empresa, o plano das três primeiras contratações e como as decisões são tomadas entre os sócios.",
+        "en": "A document with the company's values, the plan for the first three hires, and how co-founders make decisions."
+      },
+      "resources": [
+        {
+          "inst": "Harvard",
+          "title": {
+            "pt": "Exercising Leadership: Foundational Principles (edX)",
+            "en": "Exercising Leadership: Foundational Principles (edX)"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Curso",
+            "en": "Course"
+          },
+          "url": "https://www.edx.org/learn/leadership/harvard-university-exercising-leadership-foundational-principles",
+          "note": {
+            "pt": "Ronald Heifetz, Harvard Kennedy School. Gratuito como ouvinte.",
+            "en": "Ronald Heifetz, Harvard Kennedy School. Free to audit."
+          }
+        },
+        {
+          "inst": "Stanford",
+          "title": {
+            "pt": "eCorner: Entrepreneurial Thought Leaders",
+            "en": "eCorner: Entrepreneurial Thought Leaders"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Palestras",
+            "en": "Talks"
+          },
+          "url": "https://ecorner.stanford.edu/",
+          "note": {
+            "pt": "Milhares de palestras gratuitas de fundadores e investidores, do Stanford Technology Ventures Program.",
+            "en": "Thousands of free talks by founders and investors, from the Stanford Technology Ventures Program."
+          }
+        },
+        {
+          "inst": "Y Combinator",
+          "title": {
+            "pt": "YC Startup Library",
+            "en": "YC Startup Library"
+          },
+          "lang": "EN",
+          "format": {
+            "pt": "Biblioteca",
+            "en": "Library"
+          },
+          "url": "https://www.ycombinator.com/library",
+          "note": {
+            "pt": "Aulas, vídeos e textos de sócios e fundadores da YC, por tema.",
+            "en": "Lectures, videos and essays from YC partners and founders, by topic."
+          }
+        }
+      ]
+    },
+    {
+      "code": "ST-701",
+      "hours": 60,
+      "kind": "required",
+      "title": {
+        "pt": "Projeto de conclusão: lançar e apresentar",
+        "en": "Capstone: launch and pitch"
+      },
+      "why": {
+        "pt": "Leve uma startup do zero até usuários reais e um pitch para investidores. É o seu portfólio de fundador.",
+        "en": "Take a startup from zero to real users and an investor pitch. It is your founder portfolio."
+      },
+      "deliverable": {
+        "pt": "MVP no ar com usuários, métricas de quatro semanas, pitch deck, apresentação gravada de três minutos em estilo Demo Day e uma inscrição de treino para a Y Combinator.",
+        "en": "An MVP live with users, four weeks of metrics, a pitch deck, a recorded three-minute Demo Day-style pitch, and a practice Y Combinator application."
+      },
+      "resources": [
+        {
+          "inst": "Roteiro",
+          "title": {
+            "pt": "Ideia → clientes → MVP → métricas → pitch → Demo Day",
+            "en": "Idea → customers → MVP → metrics → pitch → Demo Day"
+          },
+          "lang": "PT",
+          "format": {
+            "pt": "Projeto",
+            "en": "Project"
+          },
+          "url": null,
+          "note": {
+            "pt": "Os critérios estão no fim da página da graduação.",
+            "en": "See the criteria at the bottom of the program page."
+          }
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": "sales-engineer",
+      "title": {
+        "pt": "Sales Engineering",
+        "en": "Sales Engineering"
+      },
+      "desc": {
+        "pt": "A graduação para a pessoa técnica do time de vendas: discovery, demo, prova de conceito, proposta e valor de negócio, sobre uma base técnica sólida.",
+        "en": "The program for the technical person on the sales team: discovery, demos, proofs of concept, proposals and business value, on a solid technical base."
+      },
+      "criteria": {
+        "pt": [
+          "Uma demo gravada de dez minutos, em inglês, que começa pelo problema do cliente.",
+          "Um ciclo de pré-venda completo documentado: discovery, POC com critérios, proposta e business case.",
+          "Um questionário de segurança respondido e a explicação de LGPD para um produto.",
+          "Uma arquitetura de solução na nuvem desenhada e defendida em voz alta.",
+          "Uma resposta ensaiada para: conte sobre uma POC que não deu certo."
+        ],
+        "en": [
+          "A recorded ten-minute demo, in English, that opens with the customer's problem.",
+          "A documented full pre-sales cycle: discovery, a POC with criteria, a proposal and a business case.",
+          "An answered security questionnaire and a data-protection explanation for a product.",
+          "A cloud solution architecture drawn and defended out loud.",
+          "A rehearsed answer to: tell me about a POC that failed."
+        ]
+      },
+      "periods": [
+        {
+          "id": "se1",
+          "name": {
+            "pt": "1º período",
+            "en": "Term 1"
+          },
+          "title": {
+            "pt": "Base técnica",
+            "en": "Technical base"
+          },
+          "desc": {
+            "pt": "O suficiente para responder qualquer pergunta técnica do cliente sem chamar a engenharia: código, dados, web e APIs.",
+            "en": "Enough to answer any customer technical question without calling engineering: code, data, the web and APIs."
+          },
+          "courses": [
+            "FDE-101",
+            "FDE-103",
+            "FDE-105",
+            "FDE-106",
+            "FDE-214"
+          ]
+        },
+        {
+          "id": "se2",
+          "name": {
+            "pt": "2º período",
+            "en": "Term 2"
+          },
+          "title": {
+            "pt": "Nuvem, arquitetura e segurança",
+            "en": "Cloud, architecture and security"
+          },
+          "desc": {
+            "pt": "Onde o produto roda, como se liga ao ambiente do cliente e como passar pela revisão de segurança.",
+            "en": "Where the product runs, how it connects to the customer's environment, and how to pass the security review."
+          },
+          "courses": [
+            "FDE-211",
+            "SE-201",
+            "FDE-204",
+            "SE-202"
+          ]
+        },
+        {
+          "id": "se3",
+          "name": {
+            "pt": "3º período",
+            "en": "Term 3"
+          },
+          "title": {
+            "pt": "IA aplicada à pré-venda",
+            "en": "AI for pre-sales"
+          },
+          "desc": {
+            "pt": "Quase todo produto vendido hoje tem IA. Você precisa explicar como funciona e montar uma demo com ela.",
+            "en": "Nearly every product sold today has AI in it. You need to explain how it works and build a demo with it."
+          },
+          "courses": [
+            "FDE-302",
+            "FDE-403",
+            "FDE-402"
+          ]
+        },
+        {
+          "id": "se4",
+          "name": {
+            "pt": "4º período",
+            "en": "Term 4"
+          },
+          "title": {
+            "pt": "O processo de pré-venda",
+            "en": "The pre-sales process"
+          },
+          "desc": {
+            "pt": "O núcleo da função: entender o cliente, mostrar a solução e provar que ela funciona.",
+            "en": "The core of the role: understand the customer, show the solution and prove it works."
+          },
+          "courses": [
+            "SE-401",
+            "SE-403",
+            "SE-404"
+          ]
+        },
+        {
+          "id": "se5",
+          "name": {
+            "pt": "5º período",
+            "en": "Term 5"
+          },
+          "title": {
+            "pt": "Comunicação, negociação e valor",
+            "en": "Communication, negotiation and value"
+          },
+          "desc": {
+            "pt": "Apresentar para diretoria, negociar escopo e traduzir tecnologia em dinheiro.",
+            "en": "Present to executives, negotiate scope and turn technology into money."
+          },
+          "courses": [
+            "FDE-501",
+            "FDE-502",
+            "SE-501",
+            "SE-503",
+            "FDE-503"
+          ]
+        },
+        {
+          "id": "se6",
+          "name": {
+            "pt": "6º período",
+            "en": "Term 6"
+          },
+          "title": {
+            "pt": "Conclusão e mercado",
+            "en": "Capstone and job market"
+          },
+          "desc": {
+            "pt": "Um negócio simulado de ponta a ponta e a preparação para o processo seletivo.",
+            "en": "A simulated deal end to end and preparation for the hiring loop."
+          },
+          "courses": [
+            "SE-601"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startups",
+      "title": {
+        "pt": "Startups e empreendedorismo",
+        "en": "Startups and entrepreneurship"
+      },
+      "desc": {
+        "pt": "A graduação para quem quer fundar uma startup de tecnologia: da ideia e do cliente ao produto, crescimento, captação e liderança. Além das universidades, usa material da Y Combinator.",
+        "en": "The program for anyone who wants to found a tech startup: from the idea and the customer to product, growth, fundraising and leadership. Besides universities, it uses Y Combinator material."
+      },
+      "criteria": {
+        "pt": [
+          "Vinte entrevistas com clientes documentadas e o mercado inicial escolhido.",
+          "Um MVP no ar com usuários reais e quatro semanas de métricas.",
+          "Um modelo financeiro e a cap table depois de uma rodada com SAFE.",
+          "Um pitch de três minutos gravado e uma inscrição de treino para a Y Combinator.",
+          "Uma resposta ensaiada para: por que você, e por que agora?"
+        ],
+        "en": [
+          "Twenty documented customer interviews and the chosen beachhead market.",
+          "An MVP live with real users and four weeks of metrics.",
+          "A financial model and the cap table after a SAFE round.",
+          "A recorded three-minute pitch and a practice Y Combinator application.",
+          "A rehearsed answer to: why you, and why now?"
+        ]
+      },
+      "periods": [
+        {
+          "id": "st1",
+          "name": {
+            "pt": "1º período",
+            "en": "Term 1"
+          },
+          "title": {
+            "pt": "Ideia e cliente",
+            "en": "Idea and customer"
+          },
+          "desc": {
+            "pt": "Antes de construir: achar um problema real e quem paga para resolvê-lo.",
+            "en": "Before building: find a real problem and who pays to solve it."
+          },
+          "courses": [
+            "ST-101",
+            "ST-102"
+          ]
+        },
+        {
+          "id": "st2",
+          "name": {
+            "pt": "2º período",
+            "en": "Term 2"
+          },
+          "title": {
+            "pt": "Produto e MVP",
+            "en": "Product and MVP"
+          },
+          "desc": {
+            "pt": "O mínimo de engenharia e design para colocar algo no ar e aprender com usuários.",
+            "en": "The minimum engineering and design to ship something and learn from users."
+          },
+          "courses": [
+            "FDE-221",
+            "FDE-222",
+            "FDE-214",
+            "ST-201"
+          ]
+        },
+        {
+          "id": "st3",
+          "name": {
+            "pt": "3º período",
+            "en": "Term 3"
+          },
+          "title": {
+            "pt": "IA no produto",
+            "en": "AI in the product"
+          },
+          "desc": {
+            "pt": "Quase toda startup nova usa modelos de linguagem. Você precisa saber o que dá e o que não dá para fazer com eles.",
+            "en": "Nearly every new startup uses language models. You need to know what they can and cannot do."
+          },
+          "courses": [
+            "FDE-302",
+            "FDE-402"
+          ]
+        },
+        {
+          "id": "st4",
+          "name": {
+            "pt": "4º período",
+            "en": "Term 4"
+          },
+          "title": {
+            "pt": "Vendas e crescimento",
+            "en": "Sales and growth"
+          },
+          "desc": {
+            "pt": "O fundador é o primeiro vendedor. Depois vêm o marketing e as métricas.",
+            "en": "The founder is the first salesperson. Then come marketing and metrics."
+          },
+          "courses": [
+            "SE-401",
+            "SE-503",
+            "ST-401"
+          ]
+        },
+        {
+          "id": "st5",
+          "name": {
+            "pt": "5º período",
+            "en": "Term 5"
+          },
+          "title": {
+            "pt": "Finanças, captação e jurídico",
+            "en": "Finance, fundraising and legal"
+          },
+          "desc": {
+            "pt": "Dinheiro, investidores e a estrutura da empresa, com atenção à realidade brasileira.",
+            "en": "Money, investors and company structure, with attention to Brazilian specifics."
+          },
+          "courses": [
+            "ST-501",
+            "ST-502",
+            "SE-501",
+            "FDE-502"
+          ]
+        },
+        {
+          "id": "st6",
+          "name": {
+            "pt": "6º período",
+            "en": "Term 6"
+          },
+          "title": {
+            "pt": "Time e liderança",
+            "en": "Team and leadership"
+          },
+          "desc": {
+            "pt": "Sócios, primeiras contratações, cultura e comunicação.",
+            "en": "Co-founders, first hires, culture and communication."
+          },
+          "courses": [
+            "ST-601",
+            "FDE-501"
+          ]
+        },
+        {
+          "id": "st7",
+          "name": {
+            "pt": "7º período",
+            "en": "Term 7"
+          },
+          "title": {
+            "pt": "Conclusão",
+            "en": "Capstone"
+          },
+          "desc": {
+            "pt": "Uma startup real, do zero ao pitch.",
+            "en": "A real startup, from zero to pitch."
+          },
+          "courses": [
+            "ST-701"
+          ]
+        }
+      ]
+    }
+  ]
+}
